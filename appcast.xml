@@ -6,6 +6,27 @@
         <description>Most recent updates for Avantis Hub</description>
         <language>en</language>
         <item>
+            <title>Version 0.9.13</title>
+            <pubDate>Tue, 08 Dec 2026 11:20:50 -0600</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.9.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://gjmoseley-eng.github.io/AvantisHub-releases/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<h3>New</h3>
+<ul>
+<li><strong>Who's playing.</strong> Each profile can have a band: the people, the parts they can play and the channels each part brings up. Tick who is here this week and what they play, and quick buttons leave out the channels of anyone not playing. Several people can share a part, one person can play different parts on different weeks, and a part can name a channel to bring up while nobody plays it. Click <strong>Band…</strong> above the quick buttons to set it up. Leaving channels out never mutes them.</li>
+<li>Show view has a <strong>Who's playing</strong> card, the button editor greys out actions a press would leave out, and the Monitor says what each press left out and why.</li>
+<li>A phone or iPad can set who's playing from its Status screen, if the Mac allows it in Settings, Devices. OSC can set it too, with <code>/hub/band/...</code> addresses.</li>
+</ul>
+]]></description>
+            <enclosure
+                url="https://github.com/gjmoseley-eng/AvantisHub-releases/releases/download/v0.9.13/AvantisHub-0.9.13.zip"
+                sparkle:edSignature="1zDXU9GEFwx5OcWORhsVRZBW+nHmeC/+J8lTHWM+NBqxB57QFhaQIql0HBg3uZragNIuU2zkRFb0e2GZEEpWDg=="
+                length="6774029"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 0.9.12</title>
             <pubDate>Fri, 23 Oct 2026 14:52:09 -0500</pubDate>
             <sparkle:version>13</sparkle:version>

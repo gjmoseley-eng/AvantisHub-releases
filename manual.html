@@ -141,7 +141,7 @@
 <aside id="side">
 <button type="button" id="menu" aria-label="Show or hide the contents">Contents</button>
 <div class="brand">Avantis Hub<span>User Manual</span></div>
-<div class="forver">For Avantis Hub 0.9.12. <a href="release-notes.html">What changed in each version</a></div>
+<div class="forver">For Avantis Hub 0.9.13. <a href="release-notes.html">What changed in each version</a></div>
 <input id="q" type="search" placeholder="Search the manual" autocomplete="off" aria-label="Search the manual">
 <div id="count"></div>
 <nav id="contents" aria-label="Contents"><a href="#what"><span class="n">1</span><span class="t">What Avantis Hub does</span></a><a href="#need"><span class="n">2</span><span class="t">What you need</span></a><a href="#start"><span class="n">3</span><span class="t">Getting started</span></a><a href="#window"><span class="n">4</span><span class="t">The window at a glance</span></a><a href="#safety"><span class="n">5</span><span class="t">Armed, Disarmed and Panic</span></a><a href="#console"><span class="n">6</span><span class="t">Connecting to the console</span></a><a href="#boards"><span class="n">7</span><span class="t">Boards and profiles</span></a><a href="#build"><span class="n">8</span><span class="t">Build view</span></a><a href="#mappings"><span class="n">9</span><span class="t">Mappings</span></a><a href="#targets"><span class="n">10</span><span class="t">What can be controlled</span></a><a href="#glides"><span class="n">11</span><span class="t">Snap and Glide</span></a><a href="#show"><span class="n">12</span><span class="t">Show view</span></a><a href="#buttons"><span class="n">13</span><span class="t">Quick buttons</span></a><a href="#inputs"><span class="n">14</span><span class="t">Sending cues: MIDI, OSC, Ableton Live</span></a><a href="#osc"><span class="n">15</span><span class="t">OSC reference</span></a><a href="#monitor"><span class="n">16</span><span class="t">The Monitor</span></a><a href="#menubar"><span class="n">17</span><span class="t">The menu bar</span></a><a href="#devices"><span class="n">18</span><span class="t">iPhone and iPad</span></a><a href="#shortcuts"><span class="n">19</span><span class="t">Shortcuts on iPhone and iPad</span></a><a href="#names"><span class="n">20</span><span class="t">When channel names change</span></a><a href="#sharing"><span class="n">21</span><span class="t">Using more than one Mac</span></a><a href="#settings"><span class="n">22</span><span class="t">Settings, tab by tab</span></a><a href="#updates"><span class="n">23</span><span class="t">Updates</span></a><a href="#keys"><span class="n">24</span><span class="t">Keyboard shortcuts</span></a><a href="#trouble"><span class="n">25</span><span class="t">Troubleshooting</span></a></nav>
@@ -152,7 +152,7 @@
 <div id="oldver" class="note tip hidden"></div>
 <script>
 (function () {
-  var latest = '0.9.12', first = '0.9.8', mine = (location.search.match(/[?&]v=([0-9.]+)/) || [])[1];
+  var latest = '0.9.13', first = '0.9.8', mine = (location.search.match(/[?&]v=([0-9.]+)/) || [])[1];
   function parts(v) { return v.split('.').map(Number); }
   function older(x, y) {
     var a = parts(x), b = parts(y);
@@ -574,6 +574,17 @@
 <p>Click the tile, use its shortcut, send its MIDI trigger or OSC address, tap it on a phone, or use the menu bar panel. A tile is dimmed when the hub is disarmed or not connected. Hover over a tile to see its OSC address.</p>
 <h3>Which one is in effect <span class="new">New in 0.9.7</span></h3>
 <p>A button that only sets UFX parameters, such as Tuner On or Tuner Off, shows <strong>NOW</strong> and a brighter outline in Show view while those parameters are at its values. That goes by what the hub last sent: a change made on the console's own screen is not seen, and it is forgotten when the connection drops.</p>
+<h3>Who's playing <span class="new">New in 0.9.13</span></h3>
+<p>When someone is away, the buttons that bring up the band can leave out their channels. Click <strong>Band…</strong> above the quick buttons to set up the profile's band.</p>
+<ul>
+<li><strong>Parts</strong> are what people play: Bass, Mandolin, Keys. Each part lists the channels it <strong>brings up</strong>. A part can also name channels to bring up <strong>while nobody plays it</strong>, such as a track from Live in place of a missing player.</li>
+<li><strong>People</strong> have the parts they <strong>can play</strong> ticked. Each week, tick whether they are <strong>here this week</strong> and switch on the part they are <strong>playing</strong>. Several people can play the same part, and one person can play bass one week and mandolin the next.</li>
+<li>A channel that no part names is always brought up. A channel a part names is brought up while anyone plays that part. A sends action goes by the channel it comes from. Scene recalls and UFX changes always run.</li>
+<li>Leaving something out means the button does not touch it. It is never muted or turned down because of the band.</li>
+<li>The <strong>Who's playing</strong> card in Show view lists who is in and when it last changed. In the button editor, actions left out for now are greyed, with the reason, and the Monitor says what each press left out.</li>
+<li>Switch the band off in the Band window or on the card and every button brings up everyone again, without losing who was ticked.</li>
+<li>A phone or iPad can change it from its Status screen if <strong>Can set who's playing</strong> is on for it in <a href="#settings">Settings, Devices</a>, and an app can change it over <a href="#osc">OSC</a>.</li>
+</ul>
 
 <nav class="pager" aria-label="More topics"><a class="prev" href="#show"><small>Previous</small>Show view</a><a class="next" href="#inputs"><small>Next</small>Sending cues: MIDI, OSC, Ableton Live</a></nav></section><section class="topic" data-topic="inputs"><h2 id="inputs">14. Sending cues: MIDI, OSC, Ableton Live</h2>
 <p>Click the <strong>Inputs</strong> pill for these settings. They are also under <strong>Settings &gt; Inputs</strong>. There is a tab for each kind: MIDI, OSC and Ableton Live.</p>
@@ -669,6 +680,9 @@
 <tr><td><code>/hub/&lt;strip&gt;/&lt;n&gt;/mute</code></td><td>1 or 0</td><td>1 mutes, 0 unmutes. Sending the same value twice is harmless.</td></tr>
 <tr><td><code>/hub/&lt;strip&gt;/&lt;n&gt;/fader</code></td><td>level in dB</td><td>From -54 to +10. At or below -54 is fully off, as are the words <code>-inf</code> and <code>off</code>. The fader jumps straight there.</td></tr>
 <tr><td><code>/hub/trigger/&lt;name&gt;</code></td><td>none, or 0.0 to 1.0</td><td>Fires every mapping whose trigger is this address, and presses the quick button with this address.</td></tr>
+<tr><td><code>/hub/band/here/&lt;person&gt;</code></td><td>1 or 0</td><td>1 is here this week, 0 is away. See <a href="#buttons">Who's playing</a>.</td></tr>
+<tr><td><code>/hub/band/play/&lt;person&gt;/&lt;part&gt;</code></td><td>1 or 0</td><td>Whether they play that part. The part must be ticked for them in the Band window.</td></tr>
+<tr><td><code>/hub/band/active</code></td><td>1 or 0</td><td>0 switches the band off, so every button brings up everyone. 1 switches it back on.</td></tr>
 <tr><td><code>/hub/panic</code></td><td>none</td><td>The same as the Panic button. Works whether or not the hub is armed.</td></tr>
 </table>
 <p>Examples:</p>
@@ -692,6 +706,7 @@
 <tr><td><code>/hub/song/tempo</code></td><td>number</td><td>Tempo in BPM. Also what the console's tap tempo follows, if that option is on.</td></tr>
 <tr><td><code>/hub/song/signature</code></td><td>two whole numbers</td><td>Time signature, for bar numbers. 4 4 is assumed until this arrives.</td></tr>
 </table>
+<p>People and parts in <code>/hub/band</code> addresses are written as quick button addresses are: lower case, with hyphens for spaces, so "Alex Kim" is <code>alex-kim</code>. If two come out the same, the message is refused. The band addresses send nothing to the console, so they work while the hub is disarmed.</p>
 <p>There is no address to arm the hub.</p>
 <nav class="pager" aria-label="More topics"><a class="prev" href="#inputs"><small>Previous</small>Sending cues: MIDI, OSC, Ableton Live</a><a class="next" href="#monitor"><small>Next</small>The Monitor</a></nav></section><section class="topic" data-topic="monitor"><h2 id="monitor">16. The Monitor</h2>
 <p>The Monitor runs along the bottom of Build view and is the first place to look when something does not behave. Every line has a time, a label and what happened.</p>
@@ -753,6 +768,7 @@
 <figure class="phone"><img src="img/iphone-status.png" alt="The Status screen on iPhone." width="603" height="1311" loading="lazy"><figcaption>The Status screen on iPhone.</figcaption></figure>
 <ul>
 <li>The hub's name, the link, whether the hub is armed, whether it has its console, and the current scene.</li>
+<li><strong>Who's playing:</strong> shown when the profile has a band. Tap it to tick people in and out and choose their parts, if the Mac allows this device in Settings, Devices (<strong>Can set who's playing</strong>). Otherwise it only shows them. <span class="new">New in 0.9.13</span></li>
 <li><strong>Direct control</strong>, if allowed, with the limits the Mac has set.</li>
 <li><strong>Up next</strong>, <strong>Last trigger</strong> and <strong>Recent</strong>. <strong>Clear</strong> empties Recent on that device only.</li>
 <li><strong>Hubs:</strong> every Mac the device is paired with. Tap one to switch. <strong>Pair another Mac</strong> adds one, and <strong>Forget</strong> removes the pairing.</li>
