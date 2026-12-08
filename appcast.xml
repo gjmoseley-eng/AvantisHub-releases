@@ -6,6 +6,30 @@
         <description>Most recent updates for Avantis Hub</description>
         <language>en</language>
         <item>
+            <title>Version 0.9.14</title>
+            <pubDate>Tue, 08 Dec 2026 12:45:00 -0600</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.9.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://blackmilestudios.com/avantis-hub/release-notes</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<h3>Changed</h3>
+<ul>
+<li><strong>The menu bar panel fits a lot of quick buttons.</strong> Two columns, reading down in the same order as the Show view. With more than fit in about half the screen the list scrolls, so Armed, Panic and the bottom row stay in view.</li>
+<li>Help, the manual and the release notes now open on blackmilestudios.com.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>With scroll bars always showing, the quick button editor lost its left margin and a fader action's controls could run past the edge.</li>
+</ul>
+]]></description>
+            <enclosure
+                url="https://github.com/gjmoseley-eng/AvantisHub-releases/releases/download/v0.9.14/AvantisHub-0.9.14.zip"
+                sparkle:edSignature="M/hiG79RncalNAcfNjURA71DUs7brUL6wGoyiIs6hTXkGR6bkFSxq8dl5AGNuvlHyPaKP4ENzWHedf0bEQoEAQ=="
+                length="6789398"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 0.9.13</title>
             <pubDate>Tue, 08 Dec 2026 11:20:50 -0600</pubDate>
             <sparkle:version>15</sparkle:version>
